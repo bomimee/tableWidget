@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="bomi.tablewidget.Tablewidget" pluginWidget="true" needsEntityContext="true" offlineCapable="true"
+        supportedPlatform="Web"
+        xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>Tablewidget</name>
+    <description>My widget description</description>
+    <icon/>
+    <properties>
+        <propertyGroup caption="General">
+            <property key="column" type="integer" required="true" defaultValue="1">
+                <caption>column value</caption>
+                <description></description>
+            </property>
+            <property key="row" type="integer" required="true" defaultValue="1">
+                <caption>row value</caption>
+                <description></description>
+            </property>
+        </propertyGroup>
+    </properties>
+</widget>
